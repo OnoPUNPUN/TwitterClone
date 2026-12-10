@@ -7,7 +7,7 @@ namespace TwitterClone.Domain.Entities
         private string _message;
         private bool _isRead;
 
-        protected Notification(string notificationType) : base(Guid.NewGuid())
+        public Notification(string notificationType) : base(Guid.NewGuid())
         {
             _type = notificationType;
         }
